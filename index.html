@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#263a22"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="График Калотина">
+<title>График Калотина</title><link rel="manifest" href="./manifest.json"><link rel="apple-touch-icon" href="./apple-touch-icon.png"><link rel="icon" href="./icon-192.png"><style>
+:root{color-scheme:dark;--bg:#1a281b;--panel:#273b25;--panel2:#1d3020;--gold:#d8b962;--gold2:#f3dda0;--line:#74854e;--text:#f4f3e7;--muted:#c0c9b3;--green:#32a747;--red:#c93639}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:12px}body{margin:0;background:radial-gradient(ellipse at 30% 0%,#4a5632 0,var(--bg) 62%);color:var(--text);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:15px;line-height:1.35;min-height:100vh;padding:env(safe-area-inset-top) max(10px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(10px,env(safe-area-inset-left))}.shell{max-width:1120px;margin:auto}.hero{padding-top:10px}.banner{display:block;width:100%;height:auto;border-radius:12px 12px 0 0;border:1px solid #9a8b51;background:#192a1d}.brand{display:flex;align-items:center;gap:12px;padding:13px 15px;background:linear-gradient(130deg,#3b4e2f,#253822);border:1px solid #9a8b51;border-top:0;border-radius:0 0 14px 14px;box-shadow:0 4px 16px #07140766}.brand img{width:58px;height:58px;border-radius:13px;object-fit:cover}.brand div{flex:1}.eyebrow{font-size:10px;letter-spacing:1.7px;font-weight:800;color:var(--gold2);margin:0 0 3px}h1,h2,p{margin:0}h1{font-size:clamp(23px,5vw,36px);line-height:1.05;font-weight:800}h2{font-size:20px;line-height:1.15}button,select,input{font:inherit}button,select{color:var(--text);background:linear-gradient(#3c5030,#263b24);border:1px solid #84945b;border-radius:9px;min-height:40px;padding:8px 11px;font-weight:700;cursor:pointer;touch-action:manipulation}button:active{transform:translateY(1px)}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #ffe394;outline-offset:3px}button:disabled{opacity:.42;cursor:not-allowed}button.primary,.nav button.active{background:linear-gradient(#e9d38a,#bca14f);color:#202c19;border-color:#f6dfa1;box-shadow:inset 0 1px 0 #fff7c0}button.danger{color:#ffd2d1;border-color:#b7625e}.iconBtn{font-size:24px;min-width:42px;padding:2px 9px}.nav{display:flex;gap:5px;margin:12px 0;overflow:auto;scrollbar-width:none}.nav button{flex:1 0 auto;min-height:38px;white-space:nowrap;font-size:13px}.nav::-webkit-scrollbar{display:none}main{display:grid;grid-template-columns: minmax(0,1.04fr) minmax(0,1fr);gap:13px;align-items:start}.panel{border:1px solid #9a8b51;border-radius:15px;padding:15px;background:linear-gradient(160deg,#34482b,#213421 75%);box-shadow:0 6px 17px #09160955;min-width:0}.reports{display:grid;gap:12px}.monthbar{display:flex;justify-content:space-between;align-items:center;gap:10px}.monthTitle{text-align:center}.monthTitle h2{font-size:clamp(22px,6vw,32px);font-weight:800;color:#fff4d4}.navArrow{font-size:33px;line-height:1;min-width:44px;color:var(--gold2);padding:1px 9px}.linkBtn{border:0;background:none;color:var(--gold2);font-weight:600;min-height:26px;font-size:12px;padding:2px 8px}.selectors{display:flex;align-items:center;gap:7px;margin:11px 0}.selectors select{min-height:35px;font-size:12px;padding:5px}.selectors span#saveStatus{margin-left:auto;color:var(--muted);font-size:11px;text-align:right}.week,.calgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.week{margin:4px 0 6px;text-align:center;font-size:12px;font-weight:700;color:#e5e9d5}.week span:nth-last-child(-n+2){color:#f3b4a2}.day{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;aspect-ratio:1.02;min-height:0;padding:0;border-radius:9px;border:1px solid #aeb9a374;background:#34452f;color:#fff;text-shadow:0 1px 2px #0008;overflow:hidden;font-variant-numeric:tabular-nums;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}.day b{font-size:clamp(17px,5vw,27px);line-height:1.05}.day small{font-size:clamp(10px,3vw,16px);font-weight:800;line-height:1.05}.day.E{background:#223524;border-color:#53684e;color:#a6b69b}.day.spacer{opacity:.22;pointer-events:none;background:#1f3020}.D{background:linear-gradient(158deg,#32964b,#176b30)!important}.N{background:linear-gradient(158deg,#a84bdd,#6630a3)!important}.R{background:linear-gradient(158deg,#92978f,#62685f)!important}.XD{background:linear-gradient(135deg,#218437 0 50%,#c4353b 50% 100%)!important}.XN{background:linear-gradient(135deg,#833fc3 0 50%,#c4353b 50% 100%)!important}.L{background:linear-gradient(158deg,#e2b83b,#aa7d17)!important;color:#201d0b!important;text-shadow:none!important}.S{background:linear-gradient(158deg,#3684ce,#1a5599)!important}.day.holiday{border:2px solid #ff6260;box-shadow:0 0 0 1px #602321 inset}.day.off{border:2px dashed #e2bf69}.day.current{outline:2px solid #fff4bb;outline-offset:1px}.star{position:absolute;right:3px;top:1px;font-size:12px;color:#ffdd65;line-height:1}.day .carry{position:absolute;left:2px;bottom:1px;font-size:8px;color:#fff8cc}.hint,.note{font-size:11.5px;color:var(--muted);margin:10px 0 0;line-height:1.45}.legend{display:grid;grid-template-columns:repeat(4,1fr);gap:7px 3px;padding:13px 0 10px}.legend>div{display:flex;gap:4px;align-items:center;font-size:10px;line-height:1.12}.swatch{flex:none;display:inline-grid;place-items:center;width:25px;height:25px;border:1px solid #b5c5b777;border-radius:5px;font-weight:800;font-size:10px;color:#fff}.swatch.holiday{border:2px solid #ff6260;color:#ffdc69}.swatch.off{border:2px dashed #e2bf69;color:#e2bf69}.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:10px}.tools button{font-size:12px}.sectionHead{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:12px}.small{font-size:11px;min-height:32px;padding:5px 8px}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.metrics.two{grid-template-columns:repeat(2,minmax(0,1fr))}.metric{border:1px solid #718351;border-radius:10px;padding:10px 5px;background:#1c3020;text-align:center;display:flex;flex-direction:column;justify-content:center}.metric span{font-size:11px;color:var(--muted);min-height:28px;display:grid;place-items:center}.metric strong{font-size:clamp(22px,5vw,31px);line-height:1.12;margin-top:2px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.metric small{font-size:11px;color:var(--muted)}.mainMetric strong{color:#99e27f}.highlight strong{color:#f3c778}.progress{height:9px;border-radius:8px;background:#142617;border:1px solid #81915c;overflow:hidden;margin:12px 0 5px}.progress>div{height:100%;width:0;background:linear-gradient(90deg,#559d39,#a1e782);transition:width .25s}.between{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}.rows{display:grid;gap:0;margin-top:8px}.row{display:flex;justify-content:space-between;gap:9px;padding:7px 0;border-bottom:1px solid #78885e43;font-size:13px;align-items:center}.row span{color:#d5ddc8}.row strong{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}.row:last-child{border:0}.positive{color:#a7e887}.negative{color:#ffaf9f}.tag{border:1px solid #8e995f;border-radius:20px;font-size:10px;padding:4px 8px;color:#e8d58b;white-space:nowrap}.tablewrap{overflow-x:auto;margin-top:10px}table{width:100%;border-collapse:collapse;font-size:12px;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:8px 3px;border-bottom:1px solid #82935e44;white-space:nowrap}th{font-size:10px;color:#c4cdb0;font-weight:600}th:first-child,td:first-child{text-align:left}.tableLink{min-height:29px;font-size:12px;background:none;border:0;text-align:left;padding:2px;color:var(--gold2);text-decoration:underline;text-underline-offset:3px}.activeRow{background:#66763c3d}footer{margin:16px 0 10px;text-align:center;color:#c2cbb7;border-radius:10px;overflow:hidden;border:1px solid #657748}footer>div:first-child{padding:10px;background:#263a24}footer strong,footer span{display:block}footer span{font-size:10px;margin-top:4px}footer .flag{height:15px;display:grid;grid-template-rows:repeat(3,1fr)}.flag i:nth-child(1){background:#fff}.flag i:nth-child(2){background:#168346}.flag i:nth-child(3){background:#d32c32}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}dialog{width:min(94vw,480px);max-height:88dvh;overflow:auto;background:#273a25;color:#f4f3e7;border:1px solid var(--gold);border-radius:16px;padding:16px;box-shadow:0 12px 60px #000a}dialog::backdrop{background:#0b160bd0}.dialogHead{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}.dialogHead h2{font-size:20px}.dialogHead button{min-width:38px}.dialogList{display:grid;gap:6px}.dialogList button{width:100%;display:flex;align-items:center;gap:10px;text-align:left}.dialogList button.selected{border:2px solid var(--gold2)}.dialogList button .tick{margin-left:auto;color:var(--gold2)}.dialogForm{display:grid;gap:11px}.dialogForm label{display:grid;gap:5px;font-size:13px;color:var(--muted)}.dialogForm select,.dialogForm input:not([type=checkbox]){width:100%;min-height:42px;padding:9px;background:#1b2c1c;border:1px solid #7d905b;border-radius:8px;color:#fff}.dialogForm .check{display:flex;align-items:center;gap:9px}.dialogForm input[type=checkbox]{width:19px;height:19px;accent-color:#c7ae5d}.dialogForm p{font-size:12px;color:var(--muted)}.dialogForm h3{margin:7px 0 0;font-size:15px}.dialogForm a{color:var(--gold2)}#toast{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:#e2d095;color:#18291a;padding:10px 16px;border-radius:12px;box-shadow:0 5px 20px #0007;max-width:90vw;z-index:5;display:none;text-align:center;font-weight:700;font-size:13px}#toast.show{display:block}
+@media(max-width:720px){body{padding-left:8px;padding-right:8px}.hero{padding-top:5px}main{grid-template-columns:1fr;gap:10px}.panel{padding:12px}.brand{padding:9px 10px}.brand img{height:48px;width:48px}.nav{margin:9px 0}.calgrid,.week{gap:4px}.day{border-radius:7px}.reports{gap:10px}.legend{grid-template-columns:repeat(4,minmax(0,1fr))}.legend>div{font-size:9.5px}.swatch{width:24px;height:24px}.day b{font-size:clamp(16px,5vw,24px)}.day small{font-size:clamp(10px,3vw,15px)}.metric strong{font-size:clamp(22px,6vw,30px)}}
+@media print{body{background:#fff;color:#111;padding:0}.panel,.brand,.metric,footer{box-shadow:none;background:#fff;color:#111;border-color:#888}.eyebrow,.note,.row span,.metric span,.metric small,.sectionHead,.monthTitle h2,.between{color:#333}.nav,.tools,.selectors,.navArrow,.linkBtn,.small,.iconBtn,.hint,dialog,#toast{display:none!important}.day,.swatch{print-color-adjust:exact;-webkit-print-color-adjust:exact}.banner{max-height:80px;object-fit:contain}main{display:block}.panel{break-inside:avoid;margin:8px 0}.reports{display:block}.metric strong,.mainMetric strong,.highlight strong{color:#111}.tableLink{color:#333}.flag{print-color-adjust:exact}}
+
+</style>
+
+</head>
+<body>
+<div class="shell">
+<header class="hero"><img class="banner" onerror="this.hidden=true;this.style.display='none'" src="./header.webp" alt="Художествена визуализация на ГКПП Калотина и Defender на Гранична полиция"><div class="brand"><img src="./icon-192.png" onerror="this.style.display='none'" alt=""><div><p class="eyebrow">ЛИЧЕН РАБОТЕН ГРАФИК</p><h1>ГКПП Калотина</h1></div><button id="settingsOpen" class="iconBtn" aria-label="Настройки" title="Настройки">⚙</button></div></header>
+<nav class="nav" aria-label="Раздели"><button data-jump="calendar" class="active">График</button><button data-jump="monthly">Часове</button><button data-jump="quarter">Тримесечие</button><button data-jump="leave">Отпуск</button><button data-jump="archive">Архив</button></nav>
+<main>
+<section class="panel calendar" id="calendar">
+  <div class="monthbar"><button id="prev" class="navArrow" aria-label="Предишен месец">‹</button><div class="monthTitle"><h2 id="monthName"></h2><button id="today" class="linkBtn">Днес</button></div><button id="next" class="navArrow" aria-label="Следващ месец">›</button></div>
+  <div class="selectors"><label><span class="sr">Месец</span><select id="monthSelect"></select></label><label><span class="sr">Година</span><select id="yearSelect"></select></label><span id="saveStatus" role="status">Локален запис</span></div>
+  <div class="week" aria-hidden="true"><span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Нд</span></div><div class="calgrid" id="days" aria-label="Календар"></div>
+  <p class="hint">Натисни дата за редакция. Задръж, за да изтриеш.</p>
+  <div class="legend" id="legend"></div>
+  <div class="tools"><button id="auto" class="primary">＋ Автографик 2/2</button><button id="undo">↶ Отмени</button><button id="clearMonth" class="danger">Изчисти месец</button><button id="print">Печат / PDF</button></div>
+</section>
+<div class="reports">
+<section class="panel" id="monthly"><div class="sectionHead"><div><p class="eyebrow">МЕСЕЧЕН ОТЧЕТ</p><h2 id="monthlyTitle"></h2></div><button class="small" id="normOpen">Норма ⚙</button></div>
+<div class="metrics"><div class="metric mainMetric"><span>Отработени</span><strong id="worked">0</strong><small>часа</small></div><div class="metric"><span>Норма</span><strong id="norm">0</strong><small>часа</small></div><div class="metric"><span>Остават до нормата</span><strong id="remaining">0</strong><small>часа</small></div></div>
+<div class="progress"><div id="monthProgress"></div></div><div class="between"><span id="percent"></span><span id="balance"></span></div>
+<div id="monthRows" class="rows"></div><p class="note" id="normNote"></p></section>
+<section class="panel" id="quarter"><div class="sectionHead"><div><p class="eyebrow">ТРИМЕСЕЧЕН ОТЧЕТ</p><h2 id="quarterTitle"></h2></div><span class="tag" id="qStatus"></span></div>
+<div class="metrics two"><div class="metric"><span>Отработени / норма</span><strong id="qWorked"></strong><small>часа</small></div><div class="metric highlight"><span>Над нормата</span><strong id="qOver"></strong><small>часа</small></div></div>
+<div class="tablewrap"><table><thead><tr><th>Месец</th><th>Труд</th><th>Норма</th><th>Разлика</th></tr></thead><tbody id="quarterRows"></tbody></table></div>
+<div id="qRows" class="rows"></div><p class="note">Маркираните извънредни смени вече са включени в общо отработеното. Разликата спрямо нормата е лична справка, не официално начисление.</p></section>
+<section class="panel" id="leave"><div class="sectionHead"><div><p class="eyebrow">ГОДИШЕН ОТПУСК</p><h2 id="leaveTitle"></h2></div><button class="small" id="leaveOpen">Дни ⚙</button></div>
+<div class="metrics"><div class="metric"><span>Полагаеми</span><strong id="allowance"></strong><small>дни</small></div><div class="metric"><span>Използвани</span><strong id="leaveUsed"></strong><small>дни</small></div><div class="metric mainMetric"><span>Оставащи</span><strong id="leaveRemaining"></strong><small>дни</small></div></div><div class="progress"><div id="leaveProgress"></div></div><div id="leaveRows" class="rows"></div><p class="note">Броят се отбелязаните дни отпуск, които са работни по българския календар. Планираните дни се показват отделно.</p></section>
+<section class="panel" id="archive"><div class="sectionHead"><div><p class="eyebrow">АРХИВ И ИСТОРИЯ</p><h2 id="archiveTitle"></h2></div></div><div class="tablewrap"><table><thead><tr><th>Период</th><th>Труд</th><th>Норма</th><th>Над норма</th></tr></thead><tbody id="historyRows"></tbody></table></div><div id="yearRows" class="rows"></div><div class="tools"><button id="backup">↓ Резервно копие</button><button id="restore">↑ Възстанови архив</button><input id="restoreFile" type="file" accept=".json,application/json" hidden></div></section>
+</div></main>
+<footer><div><strong>График Калотина</strong><span>Личен помощник · Неофициална справка · Данните остават на устройството</span></div><div class="flag" aria-label="Български трибагреник"><i></i><i></i><i></i></div></footer>
+</div>
+<dialog id="dialog"><form method="dialog" class="dialogHead"><h2 id="dialogTitle"></h2><button class="iconBtn" value="cancel" aria-label="Затвори">×</button></form><div id="dialogBody"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+(function (global) {
+"use strict";
+const D=86400000,H=3600000,MIN=60000, MINYEAR=2000, MAXYEAR=2099;
+const TYPES={D:{label:"Дневна",symbol:"Д",work:true},N:{label:"Нощна",symbol:"Н",work:true},R:{label:"Почивка",symbol:"П"},XD:{label:"Извънредна дневна",symbol:"ДИ",work:true,extra:true},XN:{label:"Извънредна нощна",symbol:"НИ",work:true,extra:true},L:{label:"Отпуск",symbol:"О"},S:{label:"Болничен",symbol:"Б"},E:{label:"Неотбелязан",symbol:"—"}};
+const MONTHS=["Януари","Февруари","Март","Април","Май","Юни","Юли","Август","Септември","Октомври","Ноември","Декември"];
+const Q=["I","II","III","IV"], CYCLE=["D","N","R","R"];
+const date=(y,m,d=1)=>Date.UTC(y,m,d);
+const key=t=>new Date(t).toISOString().slice(0,10);
+const parse=k=>Date.parse(k+"T00:00:00Z");
+const parts=t=>{const d=new Date(t);return [d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate()]};
+const dow=t=>new Date(t).getUTCDay();
+const isWeekday=t=>dow(t)!==0&&dow(t)!==6;
+const validKey=k=>typeof k==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(k)&&Number.isFinite(parse(k))&&key(parse(k))===k&&parts(parse(k))[0]>=MINYEAR&&parts(parse(k))[0]<=MAXYEAR;
+function sofiaNow(actual=new Date()){
+  const p=Object.fromEntries(new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Sofia",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"}).formatToParts(actual).filter(x=>x.type!=="literal").map(x=>[x.type,+x.value]));
+  return date(p.year,p.month-1,p.day)+p.hour*H+p.minute*MIN+p.second*1000;
+}
+function easter(y){ // Orthodox Easter by Julian computus; Gregorian difference is 13 days for 1900–2099.
+ const a=y%4,b=y%7,c=y%19,d=(19*c+15)%30,e=(2*a+4*b-d+34)%7;
+ const x=d+e+114;return date(y,Math.floor(x/31)-1,x%31+1)+13*D;
+}
+const fixed=[[0,1,"Нова година"],[2,3,"Национален празник"],[4,1,"Ден на труда"],[4,6,"Гергьовден"],[4,24,"Ден на българската просвета и култура"],[8,6,"Съединението"],[8,22,"Независимостта"],[11,24,"Бъдни вечер"],[11,25,"Рождество Христово"],[11,26,"Рождество Христово"]];
+const cache=new Map();
+function holidayMap(y){
+ if(cache.has(y))return cache.get(y);
+ const result={};for(const yy of [y-1,y,y+1]){
+   const f=fixed.map(([m,d,n])=>[date(yy,m,d),n]);
+   for(const [t,n] of f)result[key(t)]={kind:"holiday",name:n};
+   const e=easter(yy);["Велики петък","Велика събота","Великден","Велики понеделник"].forEach((n,i)=>result[key(e+(i-2)*D)]={kind:"holiday",name:n});
+ }
+ // For each cluster of consecutive statutory fixed holidays, compensate weekend dates on following free weekdays.
+ for(const yy of [y-1,y,y+1]){
+   const f=fixed.map(([m,d])=>date(yy,m,d));
+   for(let i=0;i<f.length;){
+     let j=i;while(j+1<f.length&&f[j+1]===f[j]+D)j++;
+     let count=f.slice(i,j+1).filter(t=>!isWeekday(t)).length,t=f[j]+D;
+     while(count){const k=key(t);if(isWeekday(t)&&!result[k]){result[k]={kind:"off",name:"Компенсаторен неприсъствен ден"};count--;}t+=D;}
+     i=j+1;
+   }
+ }
+ cache.set(y,result);return result;
+}
+function holiday(t,s){const k=key(t);if(Object.hasOwn(s.holidays,k)){const v=s.holidays[k];return v==="none"?null:{kind:v,name:v==="holiday"?"Добавен официален празник":"Добавен неприсъствен ден"};}return holidayMap(parts(t)[0])[k]||null;}
+function workday(t,s){return isWeekday(t)&&!holiday(t,s);}
+function blank(){return {version:1,days:{},norms:{},leave:{},holidays:{}};}
+function get(s,t){return s.days[key(t)]||{type:"E"};}
+function interval(t,type){if(type==="D"||type==="XD")return [t+7*H,t+19*H];if(type==="N"||type==="XN")return [t+19*H,t+D+7*H];return null;}
+const overlap=(a,b,c,d)=>Math.max(0,Math.min(b,d)-Math.max(a,c))/H;
+function stats(s,start,end,now){
+ let x={worked:0,planned:0,night:0,holiday:0,extra:0,dayShift:0,nightShift:0,extraDay:0,extraNight:0,rest:0,leave:0,sick:0,empty:0,baseNorm:0,norm:0,leaveReduction:0,sickReduction:0,sickUnknown:0,marked:0};
+ for(let t=start-D;t<end;t+=D){
+   const v=get(s,t),kind=v.type,iv=interval(t,kind);
+   if(t>=start){
+     if(kind==="D")x.dayShift++;if(kind==="N")x.nightShift++;if(kind==="XD")x.extraDay++;if(kind==="XN")x.extraNight++;
+     if(kind==="R")x.rest++;if(kind==="L")x.leave++;if(kind==="S"){x.sick++;if(!["D","N","R"].includes(v.base))x.sickUnknown++;}
+     if(kind==="E")x.empty++;else x.marked++;
+     if(workday(t,s)){x.baseNorm+=8;if(kind==="L")x.leaveReduction+=8;}
+   }
+   if(kind==="S" && v.base){
+      const si=interval(t,v.base);if(si)x.sickReduction+=overlap(si[0],si[1],start,end);
+   }
+   if(!iv)continue;
+   const [a,b]=iv,lo=Math.max(a,start),hi=Math.min(b,end);
+   if(hi<=lo)continue;
+   x.planned+=(hi-lo)/H;
+   const until=Math.min(hi,now);if(until<=lo)continue;
+   const hours=(until-lo)/H;x.worked+=hours;if(TYPES[kind].extra)x.extra+=hours;
+   for(let d=Math.floor(lo/D)*D;d<until;d+=D){
+     x.night+=overlap(lo,until,d,d+6*H)+overlap(lo,until,d+22*H,d+D);
+     if(holiday(d,s)?.kind==="holiday")x.holiday+=overlap(lo,until,d,d+D);
+   }
+ }
+ x.norm=Math.max(0,x.baseNorm-x.leaveReduction-x.sickReduction);
+ // Overrides are monthly final/adjusted norms. Periods sum overrides month by month.
+ for(let t=start;t<end;){const [y,m]=parts(t),next=date(y,m+1);const k=key(t).slice(0,7);if(Object.hasOwn(s.norms,k)){let sub=0;for(let d=t;d<next;d+=D)if(workday(d,s)&&get(s,d).type!=="L")sub+=8;for(let d=t-D;d<next;d+=D){const v=get(s,d);if(v.type==="S"){const i=interval(d,v.base);if(i)sub-=overlap(i[0],i[1],t,next);}}x.norm+=s.norms[k]-Math.max(0,sub);}t=next;}
+ x.norm=Math.max(0,x.norm);x.remaining=Math.max(0,x.norm-x.worked);x.balance=x.worked-x.norm;x.future=Math.max(0,x.planned-x.worked);x.projected=x.planned-x.norm;return x;
+}
+function yearLeave(s,y,now){let used=0,planned=0;for(let t=date(y,0);t<date(y+1,0);t+=D){if(get(s,t).type==="L"&&workday(t,s)){if(t<=now)used++;else planned++;}}const allowance=s.leave[y]??36;return {used,planned,allowance,remaining:allowance-used,after:allowance-used-planned};}
+function fill(s,anchor,phase,start,end,overwrite=false){let n=0;for(let t=start;t<end;t+=D){const k=key(t);if(overwrite||!Object.hasOwn(s.days,k)){const index=((Math.round((t-anchor)/D)+phase)%4+4)%4;s.days[k]={type:CYCLE[index]};n++;}}return n;}
+function validate(v){
+ if(!v||v.version!==1||typeof v!=="object")throw Error("Неподдържан формат на архива.");
+ const s=blank();for(const prop of ["days","norms","leave","holidays"]){if(!v[prop]||typeof v[prop]!=="object"||Array.isArray(v[prop]))throw Error("Невалиден архив.");}
+ for(const [k,d] of Object.entries(v.days)){if(!validKey(k)||!d||!Object.hasOwn(TYPES,d.type))throw Error("Невалидна смяна: "+k);const item={type:d.type};if(d.type==="S"&&["D","N","R"].includes(d.base))item.base=d.base;s.days[k]=item;}
+ for(const [k,n] of Object.entries(v.norms)){if(!validKey(k+"-01")||!Number.isFinite(n)||n<0||n>744)throw Error("Невалидна месечна норма.");s.norms[k]=n;}
+ for(const [k,n] of Object.entries(v.leave)){if(!/^\d{4}$/.test(k)||+k<MINYEAR||+k>MAXYEAR||!Number.isInteger(n)||n<0||n>366)throw Error("Невалиден отпуск.");s.leave[k]=n;}
+ for(const [k,vv] of Object.entries(v.holidays)){if(!validKey(k)||!["holiday","off","none"].includes(vv))throw Error("Невалиден календар.");s.holidays[k]=vv;}
+ return s;
+}
+global.CalendarEngine={D,H,MIN,MINYEAR,MAXYEAR,TYPES,MONTHS,Q,CYCLE,date,key,parse,parts,dow,isWeekday,sofiaNow,easter,holiday,workday,blank,get,interval,stats,yearLeave,fill,validate,validKey};
+if(typeof module!=="undefined")module.exports=global.CalendarEngine;
+})(typeof window==="undefined"?globalThis:window);
+
+</script>
+<script>
+"use strict";
+const E=CalendarEngine,{D,H,TYPES,MONTHS,Q,date,key,parse,parts,stats,holiday,workday,yearLeave}=E;
+const $=id=>document.getElementById(id), storageKey="kalotina.schedule.v1";
+let state=E.blank(), undo=null, persistent=true, now=E.sofiaNow(), [year,month]=parts(now), toastTimer, holdTimer, holdFired=false, holdStart=null;
+try{const saved=localStorage.getItem(storageKey);if(saved)state=E.validate(JSON.parse(saved));}catch(e){persistent=false;console.warn(e);}
+const f=n=>new Intl.NumberFormat("bg-BG",{maximumFractionDigits:2}).format(Math.abs(n)<.00001?0:n);
+const h=n=>f(n)+" ч.", sign=n=>(n>0.00001?"+":"")+f(n), copy=s=>JSON.parse(JSON.stringify(s));
+function msg(text){$("toast").textContent=text;$("toast").classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>$("toast").classList.remove("show"),3200);}
+function save(){try{localStorage.setItem(storageKey,JSON.stringify(state));persistent=true;$("saveStatus").textContent="✓ Запазено на устройството";}catch(e){persistent=false;$("saveStatus").textContent="⚠ Не е запазено";msg("Записът е недостъпен. Направи резервно копие.");}}
+function change(fn,message){undo=copy(state);fn(state);save();render();if(message)msg(message);}
+const period=()=>[date(year,month),date(year,month+1)];
+function sums(s,year,startMonth,number){const list=Array.from({length:number},(_,i)=>stats(s,date(year,startMonth+i),date(year,startMonth+i+1),now));const total={};for(const item of list)for(const [k,v] of Object.entries(item))total[k]=(total[k]||0)+v;total.remaining=Math.max(0,total.norm-total.worked);total.balance=total.worked-total.norm;total.projected=total.planned-total.norm;return {list,total};}
+function row(label,value,cls=""){return '<div class="row"><span>'+label+'</span><strong class="'+cls+'">'+value+'</strong></div>';}
+const set=(id,value)=>$(id).textContent=value;
+function progress(id,value){$(id).style.width=Math.max(0,Math.min(100,value))+"%";}
+function renderCalendar(){
+ set("monthName",MONTHS[month]+" "+year);$("monthSelect").value=month;$("yearSelect").value=year;
+ $("prev").disabled=year===E.MINYEAR&&month===0;$("next").disabled=year===E.MAXYEAR&&month===11;$("undo").disabled=!undo;
+ const [start,end]=period(), grid=$("days");grid.replaceChildren();
+ const offset=(E.dow(start)+6)%7;
+ for(let i=0;i<offset;i++){const blank=document.createElement("div");blank.className="day spacer";blank.setAttribute("aria-hidden","true");grid.append(blank);}
+ for(let t=start;t<end;t+=D){const k=key(t),v=E.get(state,t),type=TYPES[v.type],hol=holiday(t,state),el=document.createElement("button"),prior=E.get(state,t-D),carry=prior.type==="N"||prior.type==="XN";
+   el.className="day "+v.type+(hol?" "+hol.kind:"")+(key(now)===k?" current":"");
+   el.dataset.date=k;el.type="button";el.title=type.label+(hol?" · "+hol.name:"")+(carry?" · до 07:00 от предходна нощна":"");
+   el.setAttribute("aria-label",k+" "+el.title);
+   el.innerHTML="<b>"+parts(t)[2]+"</b><small>"+type.symbol+"</small>"+(hol?'<span class="star">'+(hol.kind==="holiday"?"★":"•")+'</span>':"")+(carry?'<span class="carry" title="Край на нощна">↳</span>':"");
+   el.onclick=()=>{if(holdFired){holdFired=false;return;}editDay(k);};
+   el.addEventListener("pointerdown",e=>{holdFired=false;holdStart=[e.clientX,e.clientY];clearTimeout(holdTimer);holdTimer=setTimeout(()=>{holdFired=true;change(s=>s.days[k]={type:"E"},"Отбелязването е изтрито. Можеш да отмениш.");},650);});
+   el.addEventListener("pointermove",e=>{if(holdStart&&Math.hypot(e.clientX-holdStart[0],e.clientY-holdStart[1])>9)clearTimeout(holdTimer);});
+   ["pointerup","pointercancel","pointerleave"].forEach(event=>el.addEventListener(event,()=>{clearTimeout(holdTimer);holdStart=null;}));el.addEventListener("contextmenu",e=>e.preventDefault());
+   grid.append(el);
+ }
+}
+function renderReports(){
+ const [start,end]=period(),a=stats(state,start,end,now),q=Math.floor(month/3),qs=date(year,q*3),qe=date(year,q*3+3),{list,total:b}=sums(state,year,q*3,3),le=yearLeave(state,year,now);
+ set("monthlyTitle",MONTHS[month]+" "+year);set("worked",f(a.worked));set("norm",f(a.norm));set("remaining",f(a.remaining));
+ const pct=a.norm>0?a.worked/a.norm*100:(a.worked>0?100:0);progress("monthProgress",pct);set("percent",f(pct)+"% изпълнение");set("balance",(a.balance>0?"↑ +":"")+f(a.balance)+" ч. разлика");
+ $("monthRows").innerHTML=row("Планирани оставащи часове",h(a.future))+row("Общо по график за месеца",h(a.planned))+row("Дневни смени (начало в месеца)",f(a.dayShift+a.extraDay)+" бр.")+row("Нощни смени (начало в месеца)",f(a.nightShift+a.extraNight)+" бр.")+row("Нощен труд 22:00–06:00",h(a.night))+row("Труд на официални празници",h(a.holiday))+row("Извънредни маркирани смени – труд",h(a.extra))+row("Почивка / отпуск / болничен",a.rest+" / "+a.leave+" / "+a.sick+" дни")+row("Неотбелязани дни",a.empty+" дни");
+ set("normNote","Базова календарна норма: "+h(a.baseNorm)+". Отпуск: −"+h(a.leaveReduction)+", болничен по утвърден график: −"+h(a.sickReduction)+". "+(Object.hasOwn(state.norms,key(start).slice(0,7))?"Има ръчно въведена коригирана норма. ":"")+(a.sickUnknown?"⚠ "+a.sickUnknown+" дни болничен без посочена първоначална смяна. ":"")+"Часовете се разпределят по календарни дати; изминалите маркирани смени се приемат за изпълнени.");
+ set("quarterTitle",Q[q]+" тримесечие · "+year);set("qStatus",now>=qe?"Приключило":now<qs?"Предстоящо":"Текущо");set("qWorked",f(b.worked)+" / "+f(b.norm));set("qOver",f(Math.max(0,b.balance)));
+ $("quarterRows").innerHTML=list.map((r,i)=>'<tr><td><button class="tableLink" data-month="'+(q*3+i)+'">'+MONTHS[q*3+i]+'</button></td><td>'+f(r.worked)+'</td><td>'+f(r.norm)+'</td><td class="'+(r.balance>0?"positive":"negative")+'">'+sign(r.balance)+'</td></tr>').join("")+'<tr><th>Общо</th><th>'+f(b.worked)+'</th><th>'+f(b.norm)+'</th><th>'+sign(b.balance)+'</th></tr>';
+ $("qRows").innerHTML=row("Маркиран извънреден труд",h(b.extra))+row("Оставащи до нормата",h(b.remaining))+row("Планирана разлика в края",sign(b.projected)+" ч.")+row("Нощен / празничен труд",f(b.night)+" / "+h(b.holiday));
+ set("leaveTitle",year+" година");set("allowance",le.allowance);set("leaveUsed",le.used);set("leaveRemaining",le.remaining);progress("leaveProgress",le.allowance?le.used/le.allowance*100:0);$("leaveRows").innerHTML=row("Планиран отпуск",le.planned+" дни")+row("Налични след планирания",le.after+" дни",le.after<0?"negative":"positive");
+ set("archiveTitle","Тримесечия · "+year);
+ $("historyRows").innerHTML=Q.map((roman,i)=>{const a=sums(state,year,i*3,3).total;return '<tr class="'+(i===q?"activeRow":"")+'"><td><button class="tableLink" data-month="'+i*3+'">'+roman+' · '+MONTHS[i*3].slice(0,3)+'–'+MONTHS[i*3+2].slice(0,3)+'</button></td><td>'+f(a.worked)+'</td><td>'+f(a.norm)+'</td><td>'+f(Math.max(0,a.balance))+'</td></tr>';}).join("");
+ const y=sums(state,year,0,12).total;
+ $("yearRows").innerHTML=row("Годишно отработени",h(y.worked))+row("Годишно нощен труд",h(y.night))+row("Годишно празничен труд",h(y.holiday))+row("Годишно маркирани извънредни",h(y.extra))+row("Извънредни над нормата по приключили тримесечия",h(Q.reduce((n,_,i)=>n+(now>=date(year,i*3+3)?Math.max(0,sums(state,year,i*3,3).total.balance):0),0)));
+}
+function render(){now=E.sofiaNow();renderCalendar();renderReports();}
+function move(delta){const d=date(year,month+delta),p=parts(d);if(p[0]<E.MINYEAR||p[0]>E.MAXYEAR)return;[year,month]=p;render();}
+function open(title,html){set("dialogTitle",title);$("dialogBody").innerHTML=html;if(!$("dialog").open)$("dialog").showModal();}
+function close(){$("dialog").close();}
+function fmtDate(k){const [y,m,d]=parts(parse(k));return d+" "+MONTHS[m].toLowerCase()+" "+y+" г.";}
+function editDay(k){const t=parse(k),v=E.get(state,t),hol=holiday(t,state),prior=E.get(state,t-D),carry=prior.type==="N"||prior.type==="XN";open(fmtDate(k),
+  '<div class="dialogList">'+Object.entries(TYPES).filter(([a])=>a!=="E").map(([a,b])=>'<button data-type="'+a+'" class="'+(a===v.type?"selected":"")+'"><span class="swatch '+a+'">'+b.symbol+'</span>'+b.label+(b.work?' · 12 ч.':'')+(a===v.type?'<span class="tick">✓</span>':'')+'</button>').join("")+'<button data-type="E" class="danger">⌫ Изтрий отбелязването</button></div><p class="note">'+(hol?hol.name+". ":"")+(carry?"Има 7 часа от нощна смяна, започнала предходната дата. ":"")+(v.type==="L"&&!workday(t,state)?"Този ден не намалява годишния отпуск, защото е неприсъствен по календар. ":"")+'</p><div class="tools"><button id="holidayEdit">Празник / неприсъствен</button></div>');
+ $("dialogBody").querySelectorAll("[data-type]").forEach(b=>b.onclick=()=>{const type=b.dataset.type;if(type==="S"){sickDialog(k,v);return;}change(s=>s.days[k]={type},"Запазено");close();});
+ $("holidayEdit").onclick=()=>holidayDialog(k);
+}
+function sickDialog(k,v){const base=v.type==="S"?v.base:v.type==="XD"?"D":v.type==="XN"?"N":v.type;open("Болничен · "+fmtDate(k),'<div class="dialogForm"><p>Посочи първоначалната смяна по утвърдения график, за да намалим нормата правилно.</p><label>Първоначална смяна<select id="sickBase"><option value="">Неизвестна</option><option value="D">Дневна (12 ч.)</option><option value="N">Нощна (12 ч.)</option><option value="R">Почивка (0 ч.)</option></select></label><button class="primary" id="sickSave">Запази болничен</button></div>');$("sickBase").value=["D","N","R"].includes(base)?base:"";$("sickSave").onclick=()=>{const b=$("sickBase").value;change(s=>s.days[k]=b?{type:"S",base:b}:{type:"S"},"Болничният е записан");close();};}
+function holidayDialog(k){open("Календар · "+fmtDate(k),'<div class="dialogForm"><label>Статус<select id="holValue"><option value="auto">Автоматично по закон</option><option value="holiday">Официален празник</option><option value="off">Неприсъствен ден (без празничен труд)</option><option value="none">Не е празник / неприсъствен</option></select></label><p>Използвай само при специално обявен ден или корекция.</p><button class="primary" id="holSave">Запази</button></div>');$("holValue").value=state.holidays[k]??"auto";$("holSave").onclick=()=>{const val=$("holValue").value;change(s=>{if(val==="auto")delete s.holidays[k];else s.holidays[k]=val;},"Календарът е коригиран");close();};}
+function autoDialog(){const [start,end]=period();open("Автоматичен график 2/2",'<div class="dialogForm"><p>Цикъл: дневна → нощна → почивка → почивка. Всички работни смени са по 12 часа.</p><label>Дата с известна смяна<input type="date" id="anchor" value="'+key(start)+'" min="2000-01-01" max="2099-12-31"></label><label>Смяната на тази дата<select id="phase"><option value="0">Дневна</option><option value="1">Нощна</option><option value="2">Първа почивка</option><option value="3">Втора почивка</option></select></label><label>От дата<input type="date" id="fillFrom" value="'+key(start)+'" min="2000-01-01" max="2099-12-31"></label><label>До дата (включително)<input type="date" id="fillTo" value="'+key(date(year,11,31))+'" min="2000-01-01" max="2099-12-31"></label><label class="check"><input type="checkbox" id="overwrite">Замени съществуващите отбелязвания (включително изтритите)</label><button class="primary" id="fillSave">Попълни</button></div>');
+ $("fillSave").onclick=()=>{const a=$("anchor").value,from=$("fillFrom").value,to=$("fillTo").value,overwrite=$("overwrite").checked;if(![a,from,to].every(E.validKey)||from>to){msg("Провери датите.");return;}if(overwrite&&!confirm("Да заменя ли всички отбелязвания в периода?"))return;let n=0;change(s=>{n=E.fill(s,parse(a),+$("phase").value,parse(from),parse(to)+D,overwrite);});msg("Попълнени "+n+" дни");close();};
+}
+function normDialog(){const k=key(date(year,month)).slice(0,7),a=stats(state,...period(),now);open("Месечна норма",'<div class="dialogForm"><p>Автоматичната норма е 8 часа за календарен работен ден, коригирана с отпуск и болничен. Ако имаш различна утвърдена норма, въведи крайния брой часове.</p><label>Крайна норма за '+MONTHS[month]+'<input id="normValue" type="number" min="0" max="744" step="0.5" value="'+(state.norms[k]??a.norm)+'"></label><button class="primary" id="normSave">Запази ръчна норма</button><button id="normReset">Върни автоматичната норма</button></div>');$("normSave").onclick=()=>{const i=$("normValue"),n=i.valueAsNumber;if(!Number.isFinite(n)||n<0||n>744){msg("Въведи валидна норма.");return;}change(s=>s.norms[k]=n,"Нормата е запазена");close();};$("normReset").onclick=()=>{change(s=>delete s.norms[k],"Автоматичната норма е възстановена");close();};}
+function leaveDialog(){open("Полагаем годишен отпуск",'<div class="dialogForm"><label>Общо дни за '+year+' година (с прехвърлени, ако има)<input id="leaveValue" type="number" min="0" max="366" step="1" value="'+(state.leave[year]??36)+'"></label><button class="primary" id="leaveSave">Запази</button></div>');$("leaveSave").onclick=()=>{const n=$("leaveValue").valueAsNumber;if(!Number.isInteger(n)||n<0||n>366){msg("Въведи валиден брой дни.");return;}change(s=>s.leave[year]=n,"Отпускът е актуализиран");close();};}
+function backup(){const blob=new Blob([JSON.stringify(state,null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="kalotina-backup-"+key(now)+".json";a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);msg("Незабавно запази файла на сигурно място.");}
+function settings(){open("Настройки",'<div class="dialogForm"><button id="setNorm">Коригирай месечната норма</button><button id="setLeave">Годишен отпуск</button><button id="setBackup">Резервно копие</button><button id="setRestore">Възстанови архив</button><h3>Как да добавиш на iPhone</h3><p>Отвори страницата в Safari → Споделяне → Добавяне към началния екран. След първото успешно онлайн зареждане приложението може да се използва офлайн.</p><h3>Методика</h3><p>Смени 07:00–19:00 и 19:00–07:00, фиксирани 12 часа по местния календар (включително при смяна на часовото време). Часовете днес се натрупват до текущата минута по българско време. Миналите отбелязани смени се приемат за отработени. При нощна смяна трудът след полунощ се отчита в следващия ден/месец/тримесечие. Нощният труд е 22:00–06:00 и е част от общия, както и празничният.</p><p>Календар по чл. 154 КТ и Наредба № 8121з-922/2022, чл. 21 и 27. Допълнително обявени неприсъствени дни или специални норми се въвеждат ръчно. Не е официален отчет или ведомост.</p><p><a href="https://webserver.justice.government.bg/home/normdoc/1594373121" target="_blank" rel="noopener">Кодекс на труда</a> · <a href="https://lex.caselaw.bg/akt/naredba-8121z-922-2022-07-22/" target="_blank" rel="noopener">Наредба за МВР</a></p><p>Всички данни са само в локалния запис на устройството. Изтриването на Safari данни или преинсталирането може да ги заличи. Резервните копия съдържат личния график: не ги качвай в GitHub и ги пази лично.</p><button id="resetAll" class="danger">Изтрий всички локални данни</button></div>');$("setNorm").onclick=normDialog;$("setLeave").onclick=leaveDialog;$("setBackup").onclick=backup;$("setRestore").onclick=()=>{close();$("restoreFile").click();};$("resetAll").onclick=()=>{if(confirm("Да изтрия ли всички смени и настройки за всички години?")){change(()=>{state=E.blank();},"Данните са изчистени");close();}};}
+$("monthSelect").innerHTML=MONTHS.map((n,i)=>'<option value="'+i+'">'+n+'</option>').join("");
+$("yearSelect").innerHTML=Array.from({length:E.MAXYEAR-E.MINYEAR+1},(_,i)=>'<option>'+ (E.MINYEAR+i)+'</option>').join("");
+$("legend").innerHTML=Object.entries(TYPES).filter(([k])=>k!=="E").map(([k,t])=>'<div><span class="swatch '+k+'">'+t.symbol+'</span>'+t.label+'</div>').join("")+'<div><span class="swatch holiday">★</span>Празник</div><div><span class="swatch off">•</span>Неприсъствен</div>';
+$("prev").onclick=()=>move(-1);$("next").onclick=()=>move(1);$("today").onclick=()=>{[year,month]=parts(E.sofiaNow());render();};
+$("monthSelect").onchange=()=>{month=+$("monthSelect").value;render();};$("yearSelect").onchange=()=>{year=+$("yearSelect").value;render();};
+$("auto").onclick=autoDialog;$("normOpen").onclick=normDialog;$("leaveOpen").onclick=leaveDialog;$("settingsOpen").onclick=settings;$("backup").onclick=backup;$("restore").onclick=()=>$("restoreFile").click();$("print").onclick=()=>window.print();
+$("undo").onclick=()=>{if(!undo)return;state=undo;undo=null;save();render();msg("Последното действие е отменено");};
+$("clearMonth").onclick=()=>{if(confirm("Да изчистя ли всички смени за "+MONTHS[month]+" "+year+"?"))change(s=>{for(let t=date(year,month);t<date(year,month+1);t+=D)s.days[key(t)]={type:"E"};},"Месецът е изчистен.");};
+$("restoreFile").onchange=async e=>{const file=e.target.files[0];e.target.value="";if(!file)return;try{if(file.size>15e6)throw Error("Архивът е прекалено голям.");const restored=E.validate(JSON.parse(await file.text()));if(confirm("Архивът ще замени всички текущи данни. Продължаваме ли?"))change(()=>state=restored,"Архивът е възстановен");}catch(err){msg("Грешка: "+err.message);}};
+document.querySelectorAll("[data-jump]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-jump]").forEach(x=>x.classList.toggle("active",x===b));$(b.dataset.jump).scrollIntoView({behavior:"smooth",block:"start"});});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-month]");if(b){month=+b.dataset.month;render();$("calendar").scrollIntoView({behavior:"smooth"});}});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)render();});
+render();if(!persistent)set("saveStatus","⚠ Провери локалния запис");setInterval(()=>{const before=key(now);now=E.sofiaNow();if(before!==key(now))render();else renderReports();},30000);
+if("serviceWorker" in navigator&&location.protocol!=="file:")navigator.serviceWorker.register("./sw.js").then(()=>{}).catch(()=>{console.warn("Offline unavailable");});
+
+</script>
+</body></html>
